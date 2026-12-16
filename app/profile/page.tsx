@@ -38,7 +38,7 @@ export default function ProfileSettingsPage() {
     const nextName = name.trim() || "Jordan Miller";
     const nextRole = role.trim() || "Production Team";
     const nextInitials = initials.trim().toUpperCase()
-      || nextName.split(" ").map((part) => part[0]).join("").slice(0, 2);
+      || nextName.split(" ").map((part: string) => part[0]).join("").slice(0, 2);
 
     localStorage.setItem("profile-settings", JSON.stringify({
       name: nextName,
